@@ -1,0 +1,6 @@
+openpyxl
+pdfplumber
+pytesseract
+pillow
+transformers
+pandas

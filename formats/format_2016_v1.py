@@ -1,0 +1,26 @@
+# Konfigurasi untuk format PEB 2016 versi 1
+
+BBOX_CONFIG = [
+    ("HeaderParser", (44, 25, 310, 136)),
+    ("BeaDanCukai1", (310, 68, 560, 100)),
+    ("BeaDanCukai2", (310, 97, 560, 134)),
+    ("EksportirParser", (44, 135, 310, 258)),
+    ("Penerima", (310, 135, 560, 185)),
+    ("PPJK", (310, 186, 560, 260)),
+    ("DataPengangkutan", (44, 259, 310, 323)),
+    ("DataPelabuhan", (310, 259, 560, 323)),
+    ("DokumenPelengkapPabean", (44, 324, 310, 384)),
+    ("DataTempatPemeriksaan", (310, 324, 560, 360)),
+    ("DataPerdagangan", (44, 360, 560, 400)),
+    ("DataTransaksiEkspor", (44, 395, 560, 435)),
+    ("DataPetiKemas", (44, 436, 310, 493)),
+    ("DataKemasan", (310, 436, 560, 493)),
+    ("DataBarangEkspor", (44, 494, 560, 520)),
+    ("DBE44", (44, 516, 74, 606)),
+    ("DBE45", (74, 516, 230, 606)),
+    ("DBE46", (230, 516, 310, 606)),
+    ("DBE47", (310, 516, 398, 606)),
+    ("DBE48", (399, 516, 492, 606)),
+    ("DBE49", (493, 516, 560, 606)),
+    ("DataPenerimaanNegara", (44, 606, 560, 642)),
+]
